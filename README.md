@@ -2,6 +2,10 @@
 
 A modern and responsive website developed for **D'Menezes Pizzaria**, designed to provide an engaging and intuitive experience for customers on both desktop and mobile devices.
 
+## 🌐 Live Demo
+
+https://dmenezes-pizzaria.vercel.app/
+
 ## 🚀 Features
 
 - Responsive design
