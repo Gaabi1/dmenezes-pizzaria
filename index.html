@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pizzaria Barreiras Bahia </title>
+        <link rel="stylesheet" href="scr/style/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    </head>
+    <body>
+        <header>
+            <nav id="navbar">
+                <img src="scr/image/logo1.png" alt="Logo D´Menezes Pizzaria" id="logo">
+                <ul id="nav-list">
+                    <li class="nav-item">
+                        <a href="#home">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#aboutUs">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu">Cardápio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials">Avaliações</a>
+                    </li>
+                </ul>
+                <a href="https://wa.me/5577981140276?text=Olá,%20quero%20fazer%20um%20pedido!"  id="btn-header"class="btn-default" >
+                    Peça Aqui
+                </a>
+                <button id="mobile-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </nav>
+            <div id="mobile-menu">
+                <ul id="mobile-nav-list">
+                    <li class="nav-item">
+                        <a href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#aboutUs">Sobre Nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#menu">Cardápio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials">Avaliações</a>
+                    </li>
+                </ul>
+                <a href="https://wa.me/5577981140276?text=Olá,%20quero%20fazer%20um%20pedido!" 
+                    class="btn-default" id="btn-header">
+                    Peça aqui!
+                </a>
+            </div>
+        </header>
+        <main id="content">
+            <!--Home-->
+            <section id="home" >
+                <div id="pizza-rain"></div>
+                <div id="banner">
+                    <img src="scr/image/banner1.png" alt="pizza">
+                </div>
+                <div id="cta">
+                    <h1 class="title">
+                        <span>Não resista </span>
+                        Peça, Morda e <br> Apaixone-se!
+                    </h1>
+                
+                    <p id="description">
+                        Da nossa família pra sua mesa!
+                        <br><span>APENAS DELIVERY OU RETIRADA!</span>
+                    </p>
+                    <div id="cta_buttons">
+                        <a href="https://drive.google.com/file/d/1xVh3do5BWin5C4HuBkTvznMGsVnPVTLC/view?usp=sharing" class="btn-default" id="btn-ver-cardapio">
+                            Ver Cardápio
+                        </a>
+                        <a href="tel:+5577981140276" id="phone_button">
+                            <button class="btn-default">
+                                <i class="fa-solid fa-phone"></i>
+                            </button>
+                            <span class="highlight">+55 77 8114-0276</span>
+                        </a>
+                    </div>
+                    <div class="social-media-buttons">
+                        <a href="https://wa.me/5577981140276?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%21" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.instagram.com/dmenezespizzaria?igsh=a2RwdXp4amhxa250">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!--About Us-->
+            <section id="aboutUs">
+                <div id="aboutUs">
+                    <div class="location-info">
+                        <h2 class="section-title">
+                            INFORMAÇÕES
+                        </h2>
+                        <p class="section-subtitle">Peça do conforto da sua casa 🍕</p>
+                        <div class="location-details">
+                            <p>📍 R. Ceilândia, Barreiras I, Barreiras-BA, 47813-218 </p>
+                            <p>🕒 Terça a domingo: 18h às 23h</p>
+                            <p>❌ Segunda: Fechado</p>
+                            <div class="info-box">
+                                <p>📦 Entrega ou retirada no local</p>
+                                <p>🍔 Peça pelo iFood também</p>
+                            </div>
+                        </div>
+                        <div class="location-btn">
+                            <a href="https://wa.me/5577981140276" target="_blank" class="btn-whatsapp">
+                                💬 Pedir pelo WhatsApp
+                            </a>
+                            <a href="https://maps.app.goo.gl/bxLGngAWG4ummsmN9" target="_blank" class="btn-default">
+                                📍 Ver no Google Maps
+                            </a>
+                            <p>Peça pelo WhatsApp ou iFood e receba quentinha! 😉</p>
+                        </div>
+                    </div>
+                    <!-- MAPA -->
+                    <div class="location-map">
+                        <iframe class="map-frame"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.90049347587!2d-45.01456590000001!3d-12.118960499999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x934ab57c4c99d1f5%3A0x8d048e22fe0a60d8!2sPizzaria%20D%27Menezes!5e0!3m2!1spt-BR!2sbr!4v1775235945938!5m2!1spt-BR!2sbr"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </section>
+            <!--Menu-->
+            <section id="menu" >
+                <h2 class="section-title">Especialidades</h2>
+                <h3 class="section-subtitle">Queridinhos do Publico</h3>
+                <div id="dishes">
+                    <div class="dish">
+                        <div class="dish-heart">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <img src="scr/image/4queijos.jpg" class="dish-img" alt="">
+                        <h3 class="dish-title">4 Queijos</h3>
+                        <span class="dish-description">Uma explosão de sabor com mussarela, provolone, parmesão e catupiry, combinados com azeitona roxa e um toque especial de orégano.</span>
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-heart">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <img src="scr/image/calabresaBarbecue.jpg" class="dish-img" alt="">
+                        <h3 class="dish-title">Calabresa com Barbecue</h3>
+                        <span class="dish-description">A combinação perfeita entre o sabor marcante da calabresa, a cremosidade da mussarela e o toque agridoce do molho barbecue, finalizada com azeitona roxa e orégano..</span>
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="dish">
+                        <div class="dish-heart">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <img src="scr/image/Calzone.jpg" class="dish-img" alt="">
+                        <h3 class="dish-title">Calzone</h3>
+                        <span class="dish-description">Dos sabores tradicionais aos especiais da casa, nossos calzones são preparados na hora, com massa macia, recheio generoso e muito sabor em cada pedaço.</span>
+                        <div class="dish-rate">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!--Testimonials-->
+            <section id="testimonials" >
+                <img src="scr/image/chef.png" id="testimonial_chef"  alt="pizzaiolo">
+                <div id="testimonials_content">
+                    <h2 class="section-title">
+                        Depoimentos
+                    </h2>
+                    <h3 class="section-subtitle">
+                        O que os clientes falam
+                    </h3>
+                    <div id="feedbacks">
+                        <div class="feedback">
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            <p>
+                                Realmente suas pizzas e calzones são maravilhosos e as entregas nota 10 tbm.
+                            </p>
+                            <p>
+                                Cliente - Barreiras-BA
+                            </p>
+                        </div>
+                        <div class="feedback">
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            <p>
+                                Pizza maravilhosa!😋Muito saborosa. Amamos!Nota 10 Que Deus abençoe 🙏❤ 
+                            </p>
+                            <p>
+                                Cliente - Barreiras-BA
+                            </p>
+                        </div>
+                        <div class="feedback">
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            <p>
+                                Borda bem recheada e massa estava no ponto. Nota 10
+                            </p>
+                            <p>
+                                Cliente - Barreiras-BA
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <img src="scr/image/wave.svg" alt="">
+            <div id="footer_items">
+                <span id="copyright">
+                    &copy 2026 Gabi 
+                </span>
+                <p class="cnpj">CNPJ: 00.000.000/0001-00</p>
+                <div class="social-media-buttons">
+                    <a href="https://wa.me/557798741215?text=Ol%C3%A1%2C%20quero%20fazer%20um%20pedido%21" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/dmenezespizzaria?igsh=a2RwdXp4amhxa250" target="_blank"  rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+        </footer>
+        <script src="scr/javaScript/main.js"></script>
+        <script src="scr/javaScript/mobileMenu.js"></script>
+        <script src="scr/javaScript/pizza-rain.js"></script>
+    </body>
+   
+</html>
