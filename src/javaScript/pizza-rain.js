@@ -1,6 +1,6 @@
 const pizzaContainer = document.querySelector("#pizza-rain");
 
-const pizzaImage = "scr/image/fatia.png";
+const pizzaImage = "src/image/fatia.png";
 
 function createPizzaSlice() {
 
